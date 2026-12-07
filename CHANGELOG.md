@@ -1,5 +1,24 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/nullmailer/compare/v5.0.0...v5.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([fbdbb63](https://github.com/rolehippie/nullmailer/commit/fbdbb63e002942cb3b7dbfbbea86545409f9169b))
+* automated release update [skip ci] ([f9ab8fa](https://github.com/rolehippie/nullmailer/commit/f9ab8fa442690f091af516b9de344f61ca61f410))
+* automated release update [skip ci] ([9d7cc0a](https://github.com/rolehippie/nullmailer/commit/9d7cc0a91566a33a858be410abb6268820b64ce9))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#113](https://github.com/rolehippie/nullmailer/issues/113)) ([0ffe6fc](https://github.com/rolehippie/nullmailer/commit/0ffe6fcfa4045bc8bb30f92d4c30d17b8979d12a))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#112](https://github.com/rolehippie/nullmailer/issues/112)) ([8d4bf2d](https://github.com/rolehippie/nullmailer/commit/8d4bf2d5b2677a42a7ff8ef752f3f5d3bfedff1b))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#108](https://github.com/rolehippie/nullmailer/issues/108)) ([a478736](https://github.com/rolehippie/nullmailer/commit/a47873635093b329314f71da516ec15967f94b1a))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#109](https://github.com/rolehippie/nullmailer/issues/109)) ([e0ba625](https://github.com/rolehippie/nullmailer/commit/e0ba6258f3956cd00d08cc69aaeaa5e311d5a9ef))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#110](https://github.com/rolehippie/nullmailer/issues/110)) ([8387e19](https://github.com/rolehippie/nullmailer/commit/8387e19918d131cccb3c44c7792aff37f65ee18e))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#115](https://github.com/rolehippie/nullmailer/issues/115)) ([886e220](https://github.com/rolehippie/nullmailer/commit/886e22003c52753a9517e56783d1ec529d46f3e2))
+* **mise:** update dependency prek to v0.5.11 ([#107](https://github.com/rolehippie/nullmailer/issues/107)) ([5d16ade](https://github.com/rolehippie/nullmailer/commit/5d16adef1e9ea7fde8a53fcd24e559dfac50a7ae))
+* **mise:** update dependency prek to v0.5.12 ([#111](https://github.com/rolehippie/nullmailer/issues/111)) ([58fca1d](https://github.com/rolehippie/nullmailer/commit/58fca1d48707fd30150c171716e0c59f1507e78c))
+* **mise:** update dependency prek to v0.6.0 ([#114](https://github.com/rolehippie/nullmailer/issues/114)) ([2924a1d](https://github.com/rolehippie/nullmailer/commit/2924a1d6e4a442d8a979388f42ef64b99306e72b))
+* **mise:** update dependency prek to v0.6.1 ([#116](https://github.com/rolehippie/nullmailer/issues/116)) ([fbb6fb3](https://github.com/rolehippie/nullmailer/commit/fbb6fb3f0d1345fcb482ca54937e5d668d86f5c4))
+
 ## [5.0.0](https://github.com/rolehippie/nullmailer/compare/v4.8.0...v5.0.0) (2026-11-09)
 
 ### Dependencies
